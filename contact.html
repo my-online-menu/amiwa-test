@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it-IT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contatta AMIWA ITALIA: telefono, email, indirizzo e modulo di contatto per richiedere informazioni o un preventivo.">
+    <title>Contatto – AMIWA ITALIA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="AMIWA ITALIA home">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span class="brand-name">AMIWA <span class="brand-name-accent">ITALIA</span></span>
+        </a>
+        <nav class="main-nav" id="mainNav" aria-label="Navigazione principale">
+            <a href="index.html">Home</a>
+            <a href="info.html">Info</a>
+            <a href="carrozzine-ortopediche.html">Carrozzine Ortopediche</a>
+            <a href="carrozzine-sportive.html">Carrozzine Sportive</a>
+            <a href="contact.html" aria-current="page" class="is-active">Contatto</a>
+            <a class="btn btn-primary nav-cta" href="#form">Richiedi un preventivo</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Apri menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main id="main">
+
+<!-- ===================== HERO ===================== -->
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Parliamone</span>
+        <h1>Contattaci</h1>
+        <p>Hai domande sulle nostre carrozzine o desideri prenotare una consulenza?
+           Il nostro team dedicato è qui per aiutarti.</p>
+        <a class="btn btn-primary btn-lg" href="#form">Contattaci subito</a>
+    </div>
+</section>
+
+<!-- ===================== INTRO ===================== -->
+<section class="section">
+    <div class="container split">
+        <div class="split-text reveal">
+            <span class="eyebrow eyebrow-dark">Assistenza clienti</span>
+            <h2>Contattaci per scoprire di più</h2>
+            <p>Amiwa è orgogliosa di offrire assistenza clienti personalizzata e reattiva a tutti i
+               nostri clienti. La nostra esperienza e competenza nel settore delle carrozzine ci
+               consentono di comprendere le tue esigenze e fornirti le migliori soluzioni e consigli.</p>
+            <a class="btn btn-outline" href="#form">Scrivici ora</a>
+        </div>
+        <div class="split-media reveal">
+            <img src="https://www-static.amiwaitalia.com/wp-content/uploads/2025/03/Unknown-13-2-822x1024.jpeg" alt="AMIWA ITALIA assistenza clienti" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<!-- ===================== INFO CARDS ===================== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="info-cards">
+            <a class="info-card reveal" href="tel:+393498930360">
+                <span class="info-card-icon">📞</span>
+                <h3>Telefono</h3>
+                <strong>+39 349 893 0360</strong>
+                <p>Chiamaci nei giorni feriali dalle 09:00 alle 18:00.</p>
+            </a>
+            <a class="info-card reveal" href="mailto:info@amiwaitalia.com">
+                <span class="info-card-icon">✉️</span>
+                <h3>E-mail</h3>
+                <strong>info@amiwaitalia.com</strong>
+                <p>Ti risponderemo entro 24 ore nei giorni feriali.</p>
+            </a>
+            <div class="info-card reveal">
+                <span class="info-card-icon">📍</span>
+                <h3>Indirizzo</h3>
+                <strong>Via Grande, 111 – 31030 Castello di Godego (TV), Italia</strong>
+                <p>Siamo aperti nei giorni feriali dalle 09:00 alle 18:00.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== FORM ===================== -->
+<section class="section" id="form">
+    <div class="container container-narrow">
+        <div class="section-head">
+            <span class="eyebrow eyebrow-dark">Modulo di contatto</span>
+            <h2>Inviaci un messaggio</h2>
+            <p>Compila il modulo: ti ricontatteremo al più presto con tutte le informazioni.</p>
+        </div>
+        <div class="contact-form-wrap">
+            <div class="alert alert-success" id="formSuccess" role="status" hidden>
+                <strong>Grazie!</strong> Il tuo messaggio è stato inviato. Ti ricontatteremo al più presto.
+            </div>
+            <div class="alert alert-error" id="formError" role="alert" hidden>
+                Controlla i campi evidenziati e riprova.
+            </div>
+
+            <form method="post" action="submit.php" novalidate class="contact-form" id="contactForm">
+                <!-- honeypot anti-spam -->
+                <div class="hp" aria-hidden="true">
+                    <label>Lascia vuoto<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+                </div>
+
+                <div class="form-row">
+                    <div class="field">
+                        <label for="name">Nome e cognome *</label>
+                        <input type="text" id="name" name="name" required minlength="2">
+                    </div>
+                    <div class="field">
+                        <label for="phone">Telefono</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="subject">Oggetto</label>
+                        <select id="subject" name="subject">
+                            <option>Richiesta informazioni</option>
+                            <option>Preventivo carrozzina sportiva</option>
+                            <option>Preventivo carrozzina ortopedica</option>
+                            <option>Accessori</option>
+                            <option>Assistenza e manutenzione</option>
+                            <option>Altro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="message">Messaggio *</label>
+                    <textarea id="message" name="message" rows="6" required minlength="10"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg btn-block">Invia messaggio</button>
+                <p class="form-note">* Campi obbligatori. I tuoi dati sono trattati con riservatezza.</p>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== DOVE SIAMO ===================== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow eyebrow-dark">Vieni a trovarci</span>
+            <h2>Dove siamo</h2>
+            <p>Il nostro showroom è facilmente raggiungibile da Firenze e dall’outlet The Mall.
+               Siamo situati a Cerreto Guidi, in provincia di Firenze.</p>
+        </div>
+        <div class="map-wrap">
+            <iframe
+                title="Mappa AMIWA ITALIA"
+                src="https://www.google.com/maps?q=Via%20Grande%20111%20Castello%20di%20Godego%20TV&output=embed"
+                width="100%" height="420" style="border:0;" allowfullscreen=""
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <a class="brand" href="index.html" aria-label="AMIWA ITALIA home">
+                <span class="brand-mark" aria-hidden="true">A</span>
+                <span class="brand-name">AMIWA <span class="brand-name-accent">ITALIA</span></span>
+            </a>
+            <p>Carrozzine sportive e ortopediche su misura, progettate e realizzate in Italia.
+               Tecnologia e design al servizio della tua libertà di movimento.</p>
+            <div class="socials" aria-label="Social">
+                <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+                <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Pagine</h4>
+            <a href="index.html">Home</a>
+            <a href="info.html">Info</a>
+            <a href="carrozzine-ortopediche.html">Carrozzine Ortopediche</a>
+            <a href="carrozzine-sportive.html">Carrozzine Sportive</a>
+            <a href="contact.html">Contatto</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contatti</h4>
+            <a href="tel:+393498930360">+39 349 893 0360</a>
+            <a href="mailto:info@amiwaitalia.com">info@amiwaitalia.com</a>
+            <span class="footer-address">Via Grande, 111 – 31030 Castello di Godego (TV), Italia</span>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <p>© 2026 AMIWA ITALIA. Tutti i diritti riservati.</p>
+        <p>P.IVA — Castello di Godego (TV)</p>
+    </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
